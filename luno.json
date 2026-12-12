@@ -1,0 +1,33 @@
+{
+  "name": "HoloStand",
+  "version": "1.0.0",
+  "description": "Standalone & Workshop-Embeddable Steampunk Hologram Stand projecting ChristmasTree, DNABases, and JackOLantern",
+  "type": "luno-web-app",
+  "entrypoint": {
+    "file": "src/HoloStand.js",
+    "class": "HoloStand",
+    "method": "run"
+  },
+  "main": [
+    "src/HoloProjectorStand.js",
+    "src/HoloStand.js"
+  ],
+  "library": [
+    "DomBasics.js",
+    "UITools.js",
+    "ThreeJSLoader.js"
+  ],
+  "styles": [],
+  "visibilitySets": {
+    "holostand-integration-light": {
+      "description": "Lean HoloProjectorStand mountInto & exhibit-switching surface",
+      "trimMode": "public",
+      "libraryMode": "none",
+      "files": [
+        "HoloStand/luno.json",
+        "HoloStand/src/HoloProjectorStand.js:public",
+        "HoloStand/src/HoloStand.js:skeleton"
+      ]
+    }
+  }
+}
